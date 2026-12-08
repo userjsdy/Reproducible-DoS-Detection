@@ -1,0 +1,7 @@
+﻿Component,DNN,SimpleRNN
+Input,F-dimensional feature vector,1 × F tensor
+First hidden layer,"Dense (128), ReLU","SimpleRNN (128), tanh"
+Second hidden layer,"Dense (64), ReLU","Dense (64), ReLU"
+Third hidden layer,"Dense (32), ReLU","Dense (32), ReLU"
+Dropout,0.3 after each hidden layer,0.3 after each hidden layer
+Output,"Dense (2), softmax","Dense (2), softmax"

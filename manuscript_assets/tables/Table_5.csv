@@ -1,0 +1,4 @@
+﻿Dataset,Layer max. Δabs,Trained NoSMOTE max. Δabs,Trained SMOTE max. Δabs
+NSL-KDD,0,0,0
+UNSW-NB15,0,0,0
+CICDoS2017,0,0,0
