@@ -12,3 +12,7 @@ Permanent results commit: c6578032ae5a7f335611f4f7c2d33248e490d8e9
 - The first workflow attempt failed before computation because Python 3.13.5 was not available on Ubuntu 26.04. The workflow was pinned to Ubuntu 24.04, preserving the recorded Python and library versions. Runs 2 and 3 succeeded.
 
 Permanent files: verified_outputs/ (39 files at the results commit). These include the audit CSVs, regenerated post-hoc data and figures, consolidated logs, and manuscript figures. No training was performed. This is a saved-prediction reproduction, not a full rerun from raw data. The raw-input provenance, permissions, code license, history/privacy review, publication approval and DOI remain separate release gates.
+
+## Additional complete table verification
+
+Successful workflow run 48139245128 tested commit e04fc6718d818ab0c352a543f3cfb6c5fe275483. The archive commit is 94fa16c821e2431d8d047fa766d4fde7813c662b. All 558 checks passed across eight manuscript and three supplementary tables. The permanent report is verified_outputs/audit_output/manuscript_table_checks.csv. Four original V5 notebooks have zero saved cell outputs and no hits for the checked common secret patterns; this is a limited static scan, not certification of the entire repository history. Dataset input fingerprints and original environment records have been archived. CIC DoS parquet provenance and release rights remain unresolved.

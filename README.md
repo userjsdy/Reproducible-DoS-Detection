@@ -1,12 +1,25 @@
 # Reproducible Evaluation of DNN and SimpleRNN for DoS Detection
 
-Research artifacts for the manuscript by Maulana Rizqy Hidayatulloh and Juri Pebrianto, Syarif Hidayatullah State Islamic University Jakarta.
+Research artifacts for Maulana Rizqy Hidayatulloh and Juri Pebrianto, Syarif Hidayatullah State Islamic University Jakarta.
 
-**Status: private staging repository; not yet a public archival release.** The manuscript and artifact collection must be checked before release. No DOI has been assigned.
+**Status: private staging repository, not a published archive.** Saved-prediction reproduction and table verification passed. Public release, dataset-source review, license and DOI remain pending.
 
 ## Experimental design
 
-Binary normal vs. DoS-related traffic on NSL-KDD, UNSW-NB15 and CIC DoS (2017). NoSMOTE and SMOTE on all three datasets, and class weighting on UNSW-NB15 and CIC DoS, with DNN and one-step SimpleRNN across ten matched seeds (42, 123, 456, 789, 1011, 1213, 1415, 1617, 1819, 2021). Target: 160 primary training runs.
+Binary normal versus DoS-related traffic on NSL-KDD, UNSW-NB15 and CIC DoS (2017). NoSMOTE and SMOTE on all three datasets, and class weighting on UNSW-NB15 and CIC DoS, with DNN and one-step SimpleRNN across ten matched seeds (42, 123, 456, 789, 1011, 1213, 1415, 1617, 1819, 2021). There are 160 primary training runs.
+
+## Reproduce the analysis
+
+See [reproduction guide](docs/REPRODUCTION.md), [verified results](docs/VERIFIED_RESULTS.md), [dataset fingerprints](docs/dataset_input_fingerprints.csv), and [dataset distribution review](docs/DATASET_DISTRIBUTION_REVIEW.md).
+
+The [verified outputs](verified_outputs/) contain the permanent evidence from the successful reproduction and archival workflow, including:
+
+- 160/160 independent SHA-256 checks, all passing.
+- 80 post-hoc prediction analyses reproduced; seven CSVs, metadata JSON and eight PNGs match the supplied source archive byte-for-byte.
+- Four manuscript PNGs match the supplied Stage-2 figures byte-for-byte.
+- 558 manuscript and supplementary table checks across 11 tables, zero mismatches.
+
+See [successful workflow run 48139245128](https://github.com/userjsdy/Reproducible-DoS-Detection-/actions/runs/48139245128). Reproducing saved predictions requires no new training. Raw-data training reproduction remains a separate task. Validation selects operational thresholds; matched test FPR is descriptive, not a deployment threshold. Do not use partial legacy aggregate exports as the full 160-run dataset.
 
 ## Official dataset sources
 
@@ -14,14 +27,8 @@ Binary normal vs. DoS-related traffic on NSL-KDD, UNSW-NB15 and CIC DoS (2017). 
 - UNSW-NB15: https://research.unsw.edu.au/projects/unsw-nb15-dataset
 - CIC DoS (2017): https://www.unb.ca/cic/datasets/dos-dataset.html (distinct from CIC-IDS2017).
 
-Raw datasets are not redistributed. CIC DoS prepared parquet provenance must be verified before claiming full training reproduction.
-
-## Reproduction
-
-The original V5 notebooks use Google Colab and a mounted Drive root. Run the eight dataset/preset combinations and use the same software environment. Validation selects operational thresholds; matched test FPR is descriptive, not a deployment threshold. Saved-prediction reproduction does not require retraining. See documentation and the artifact manifest as they are added.
-
-Original V5 cross-dataset aggregate exports may cover only a subset of configurations; per-preset archives are the authoritative inputs for consolidation. Do not interpret partial aggregate files as the full 160 runs.
+Raw datasets are not redistributed. The prepared CIC DoS parquet provenance remains unresolved.
 
 ## Release and licensing
 
-Public release, distribution permissions, code license, and Zenodo DOI are pending author review. Do not cite this private staging repository as a published archive.
+Public release, distribution permissions, code license and Zenodo DOI are pending author review. Do not cite this private staging repository as a published archive.
