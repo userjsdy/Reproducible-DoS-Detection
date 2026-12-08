@@ -1,0 +1,12 @@
+{
+  "scope": "UNSW-NB15 and CICDoS2017; NoSMOTE/SMOTE; DNN/SimpleRNN; 10 seeds each",
+  "n_files": 80,
+  "matched_split_groups": 20,
+  "max_logged_metric_abs_difference": 2.7167773690439656e-09,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scikit_learn": "1.8.0",
+  "matplotlib": "3.10.8",
+  "notes": "Calibration: 10 fixed equal-width bins, seed-wise means across nonempty bins; n_seeds reported. PR plot: mean +/- sample SD at common recall grid; AP computed separately from raw predictions. Matched FPR is descriptive test ROC interpolation. No causal attribution."
+}
