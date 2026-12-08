@@ -8,7 +8,8 @@ Proposed version: v1.0.0 (software and associated reproducibility artifacts).
 - [x] Prepare .zenodo.json metadata and proposed release notes.
 - [x] Complete automated reachable-history hygiene scan (45 commits, 126 text blobs, 160 NPZ blobs; no flagged paths or high-confidence credential patterns). See RELEASE_HYGIENE.md.
 - [ ] Review remaining binary metadata and confirm publication rights.
-- [ ] Confirm Kaggle dataset license and derived-artifact distribution rights; confirm other source obligations.
+- [x] Confirm displayed Kaggle dataset license: CC BY-NC-SA 4.0 (author-supplied data-card screenshot, 2026-12-09).
+- [ ] Confirm distribution rights for derived artifacts, including labels/indices, and other source obligations.
 - [ ] Authors approve metadata, archive scope and code license. The proposed version is not yet published. No license has been selected in .zenodo.json.
 - [ ] Change the existing repository to public (only with author approval).
 - [ ] At https://zenodo.org/account/settings/github/, click Sync now and enable this specific repository.
