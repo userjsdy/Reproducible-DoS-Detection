@@ -31,6 +31,8 @@ jobs:
           python scripts/consolidate_operating_points.py
       - name: Verify all 160 saved predictions
         run: python scripts/verify_predictions.py
+      - name: Compare all independent source hashes
+        run: python scripts/check_independent_hashes.py
       - name: Recompute original post-hoc analysis
         run: python posthoc/posthoc_analysis.py --source "results V5" --output posthoc_recomputed
       - name: Compare original reference means
@@ -49,3 +51,32 @@ jobs:
             consolidated/
           retention-days: 14
           if-no-files-found: warn
+
+  archive-verified:
+    needs: reproduce
+    if: github.event_name == 'push' && contains(github.event.head_commit.message, '[archive verified outputs]')
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Ensure tested commit is still the branch head
+        run: test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/download-artifact@v4
+        with:
+          name: v5-reproduction-output
+          path: verified_outputs
+      - name: Archive tested outputs permanently
+        run: |
+          test -f verified_outputs/audit_output/independent_sha256_160.csv
+          test -f verified_outputs/posthoc_recomputed/03_summary_mean_sd.csv
+          test -f verified_outputs/figures_recomputed/Fig4_Calibration.png
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add verified_outputs/
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive verified V5 reproduction outputs"
+            git push origin HEAD:main
+          fi

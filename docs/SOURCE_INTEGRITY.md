@@ -1,0 +1,5 @@
+# V5 independent source-integrity verification
+
+The 80 independent reference checksums in drive_sha256_remaining80.csv were retrieved from the source Google Drive file metadata on 2026-12-09 (Jakarta time). The other 80 expected SHA-256 values were recorded in the supplied original Stage-1 integrity audit. The script checks all 160 actual repository payloads against those references and writes a separate audit CSV. This is not a new training experiment. A successful check does not certify dataset licensing or raw-data provenance.
+
+The previous successful Actions run 48137079961 at ea39deab81761f59fd1ceef00a11c42c5d04a8aa verified all 160 NPZ schema and score metrics, matched all 48 selected Stage-1 reference means exactly, and regenerated the four manuscript figures at 300 DPI. Maximum archived metric discrepancy was 2.7167773690439656e-09. The next run also checks the 80 newly collected Drive hashes. The verified_outputs directory, if created by the archive job, contains regenerated outputs, not byte-identical original source figures; no original experimental files are changed.
