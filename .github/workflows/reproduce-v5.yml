@@ -37,6 +37,8 @@ jobs:
         run: python posthoc/posthoc_analysis.py --source "results V5" --output posthoc_recomputed
       - name: Compare original reference means
         run: python scripts/check_posthoc_reference.py
+      - name: Validate all frozen manuscript and supplementary tables
+        run: python scripts/validate_manuscript_tables.py
       - name: Rebuild manuscript figures
         run: python manuscript_assets/build_figures.py --posthoc posthoc_recomputed --v5 "results V5" --output figures_recomputed
       - name: Store verification outputs in this private repository's Actions artifacts
