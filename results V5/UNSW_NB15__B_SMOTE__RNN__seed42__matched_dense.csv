@@ -1,0 +1,2 @@
+dataset,preset,model,seed,n_samples,max_abs_difference,tolerance,passed
+UNSW-NB15,B_SMOTE,RNN,42,1024,0.0,1e-05,True

@@ -1,0 +1,2 @@
+dataset,preset,seed,model,val_max_abs_diff,test_max_abs_diff,tolerance,passed,best_epoch_replay
+NSL-KDD,B_NOSMOTE,42,DNN,0.0,0.0,1e-06,True,29
