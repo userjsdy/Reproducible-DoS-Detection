@@ -1,0 +1,14 @@
+# Verified V5 reproduction results
+
+Successful GitHub Actions run: https://github.com/userjsdy/Reproducible-DoS-Detection-/actions/runs/48138158973
+Tested commit: a9de92e454cd01dacacdf973943d1407a73eb479
+Permanent results commit: c6578032ae5a7f335611f4f7c2d33248e490d8e9
+
+- 160 unique primary runs, 16 groups of 10 seeds, 160 operating-point records.
+- 160/160 NPZ payloads passed schema, split, metric and Git blob checks. Independent SHA-256 checks passed for all 160 (80 original Stage-1 source audit, 80 live Drive metadata).
+- Maximum archived metric discrepancy: 2.7167773690439656e-09.
+- All 80 post-hoc runs, 20 matched groups, 48 selected reference means reproduced with zero absolute error.
+- All seven original Stage-1 result CSVs and metadata JSON, all eight Stage-1 PNGs, and all four Stage-2 manuscript PNGs matched their original supplied archive Git blob hashes exactly. All 12 regenerated PDFs were archived; their hashes differ from the original PDFs (not asserted byte-identical).
+- The first workflow attempt failed before computation because Python 3.13.5 was not available on Ubuntu 26.04. The workflow was pinned to Ubuntu 24.04, preserving the recorded Python and library versions. Runs 2 and 3 succeeded.
+
+Permanent files: verified_outputs/ (39 files at the results commit). These include the audit CSVs, regenerated post-hoc data and figures, consolidated logs, and manuscript figures. No training was performed. This is a saved-prediction reproduction, not a full rerun from raw data. The raw-input provenance, permissions, code license, history/privacy review, publication approval and DOI remain separate release gates.

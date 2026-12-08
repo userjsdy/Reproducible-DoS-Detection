@@ -1,7 +1,5 @@
-# Saved prediction inventory and verification
+# Saved-prediction verification
 
-The manifest lists the 160 required V5 saved predictions in the eight finalized dataset/preset combinations. All filenames and byte sizes were matched to the Google Drive results V5 folder. Git blob SHA-1 values identify repository bytes at the inventory snapshot. The 80 Stage-1 expected SHA-256 values were transcribed from the author's uploaded V5_PostHoc_Analysis/results/02_integrity_audit.csv in its original dataset/preset/model/seed order. Only one GitHub payload was independently SHA-256 verified in this session; blank verification cells mean not yet checked, not failure.
+All 160 NPZ files passed the independent SHA-256 check in successful Actions run 48138158973. See docs/SOURCE_INTEGRITY.md and docs/VERIFIED_RESULTS.md, and verified_outputs/audit_output/independent_sha256_160.csv. The original manifest is an inventory snapshot; its stage5_verified_sha256 field reflects the first audit batch only, not the final status. The final independent audit CSV is authoritative.
 
-Run `python scripts/verify_predictions.py` in a local clone with the post-hoc dependencies installed. It checks file sizes, Git blob hashes, independent Stage-1 hashes where present, NPZ metadata, labels, finite probabilities, split identities and archived fixed-threshold/score metrics. The script writes a separate audit_output directory and never retrains or edits V5 sources. The script has not been executed end to end yet. For the other 80 files, an independent source-byte comparison with Drive is still pending.
-
-Release remains pending audit completion, provenance and licensing review, author approval, and archival DOI.
+Run python scripts/verify_predictions.py and python scripts/check_independent_hashes.py. The checks validate the actual repository bytes and archived predictions against the original metrics and independent source checksums. No training or changes to V5 inputs are required.

@@ -1,0 +1,6 @@
+dataset,relative_path,size_bytes,sha256
+NSL-KDD,datasets/nslkdd/raw/extracted/archive (1)/KDDTrain+.txt,19109424,1b86d2f957b33082081bba410fe129b475efebcc13c9014c3f447c8271aadf95
+NSL-KDD,datasets/nslkdd/raw/extracted/archive (1)/KDDTest+.txt,3441513,fa46b0935342616aa83b7c2578db355b6a7aaabbc492248172c7a1e8b7ab8f84
+UNSW-NB15,datasets/unswnb15/raw/extracted/archive/UNSW_NB15_training-set.csv,15380800,734fe6642edf758f7c94d7d9149426b49d202fe8e7bf0bef47392489c3c0a559
+UNSW-NB15,datasets/unswnb15/raw/extracted/archive/UNSW_NB15_testing-set.csv,32293018,bec7dd5ec88dc2a0ccc7a07879d338395ed7421750f675fd0339e07dfe0648fa
+CICDoS2017,datasets/cicdos/raw/extracted/cicdos2017.parquet,27771330,b1a960be2fbd9e22346cff7d8338854737fd4a7536445e98fdd33c0bd8aa6178

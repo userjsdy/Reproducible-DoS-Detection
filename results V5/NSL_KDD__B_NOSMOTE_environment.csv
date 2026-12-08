@@ -1,0 +1,31 @@
+item,value
+python,3.13.18
+platform,Linux-6.6.159+-x86_64-with-glibc2.39
+processor,x86_64
+cpu_count,2
+hardware,CPU
+tensorflow,2.21.0
+numpy,2.4.6
+pandas,2.2.3
+scikit-learn,1.6.1
+imbalanced-learn,0.14.2
+op_determinism_requested,True
+gpu_devices,[]
+RUN_PRESET,B_NOSMOTE
+RUN_TAG,NSL_KDD__B_NOSMOTE
+imbalance,none
+smote_strategy,
+scaler,minmax
+arch,base
+rnn_protocol,time-step 1
+models,"['DNN', 'RNN']"
+pipeline,v5
+log1p,"signed: sign(x)*log1p(|x|), semua kolom numerik"
+oversampler,none
+onehot,setelah oversampling; kategori train-aktual + 1 kolom tak dikenal
+cat_cols,"['protocol_type', 'service', 'flag']"
+MAX_EPOCHS,100
+ES_PATIENCE,10
+SEEDS,"[42, 123, 456, 789, 1011, 1213, 1415, 1617, 1819, 2021]"
+THRESHOLDS,"[0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]"
+SMOKE_TEST,False

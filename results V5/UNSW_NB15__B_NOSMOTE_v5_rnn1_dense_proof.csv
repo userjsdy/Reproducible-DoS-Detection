@@ -1,0 +1,3 @@
+activation,n,d,units,max_abs_difference,recurrent_contribution,tolerance,passed
+tanh,256,42,16,0.0,0.0,1e-06,True
+relu,256,42,16,0.0,0.0,1e-06,True
