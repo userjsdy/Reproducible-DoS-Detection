@@ -6,7 +6,8 @@ Proposed version: v1.0.0 (software and associated reproducibility artifacts).
 - [x] Validate the 11 manuscript/supplementary tables.
 - [x] Record five working-input fingerprints and author-confirmed CIC-DoS2017 acquisition URL.
 - [x] Prepare .zenodo.json metadata and proposed release notes.
-- [ ] Complete and review reachable-history privacy scan.
+- [x] Complete automated reachable-history hygiene scan (45 commits, 126 text blobs, 160 NPZ blobs; no flagged paths or high-confidence credential patterns). See RELEASE_HYGIENE.md.
+- [ ] Review remaining binary metadata and confirm publication rights.
 - [ ] Confirm Kaggle dataset license and derived-artifact distribution rights; confirm other source obligations.
 - [ ] Authors approve metadata, archive scope and code license. The proposed version is not yet published. No license has been selected in .zenodo.json.
 - [ ] Change the existing repository to public (only with author approval).
