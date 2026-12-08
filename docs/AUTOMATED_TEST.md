@@ -1,0 +1,3 @@
+# Automated reproduction test
+
+The workflow verifies 160 saved predictions and reruns the original post-hoc analysis for 80 runs. It compares 48 nonmissing group means transcribed from the supplied Stage-1 summary CSV, using absolute tolerance 1e-6. The reference CSV is a selected extract, not the full original summary file. It rebuilds four manuscript figures, and saves outputs as private Actions artifacts. It neither retrains nor changes the committed experimental inputs. A successful run verifies saved-prediction reproduction under the recorded analysis environment, not independent training reproduction or raw-dataset provenance. Remaining independent Drive comparisons and original-figure checks are separate release gates.

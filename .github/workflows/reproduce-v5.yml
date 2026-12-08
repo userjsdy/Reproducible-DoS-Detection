@@ -1,0 +1,51 @@
+name: V5 saved-prediction reproduction
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/reproduce-v5.yml'
+      - 'scripts/**'
+      - 'posthoc/**'
+      - 'manuscript_assets/build_figures.py'
+      - 'results V5/**'
+      - 'reproducibility/npz_manifest.csv'
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - name: Install recorded analysis environment
+        run: python -m pip install -r posthoc/requirements.txt
+      - name: Consolidate archived run and threshold logs
+        run: |
+          python scripts/consolidate_v5.py
+          python scripts/consolidate_operating_points.py
+      - name: Verify all 160 saved predictions
+        run: python scripts/verify_predictions.py
+      - name: Recompute original post-hoc analysis
+        run: python posthoc/posthoc_analysis.py --source "results V5" --output posthoc_recomputed
+      - name: Compare original reference means
+        run: python scripts/check_posthoc_reference.py
+      - name: Rebuild manuscript figures
+        run: python manuscript_assets/build_figures.py --posthoc posthoc_recomputed --v5 "results V5" --output figures_recomputed
+      - name: Store verification outputs in this private repository's Actions artifacts
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v5-reproduction-output
+          path: |
+            audit_output/
+            posthoc_recomputed/
+            figures_recomputed/
+            consolidated/
+          retention-days: 14
+          if-no-files-found: warn
