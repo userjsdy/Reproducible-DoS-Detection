@@ -27,8 +27,8 @@ See [successful workflow run 48139245128](https://github.com/userjsdy/Reproducib
 - UNSW-NB15: https://research.unsw.edu.au/projects/unsw-nb15-dataset
 - CIC DoS (2017): https://www.unb.ca/cic/datasets/dos-dataset.html (distinct from CIC-IDS2017).
 
-Raw datasets are not redistributed. The prepared CIC DoS parquet provenance remains unresolved.
+Raw datasets are not redistributed. The CIC-DoS2017 working parquet was obtained from the author-confirmed [Kaggle distribution by dhoogla](https://www.kaggle.com/datasets/dhoogla/cicdos2017). Its fingerprint is recorded; the exact Kaggle version and redistribution terms remain unverified.
 
 ## Release and licensing
 
-Public release, distribution permissions, code license and Zenodo DOI are pending author review. Do not cite this private staging repository as a published archive.
+Public release, distribution permissions, code license and Zenodo DOI are pending author review. See the [release checklist](docs/ZENODO_RELEASE_CHECKLIST.md) and [proposed release notes](RELEASE_NOTES.md). The proposed version is v1.0.0. Do not cite this private staging repository as a published archive.

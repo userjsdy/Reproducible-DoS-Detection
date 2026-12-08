@@ -1,0 +1,22 @@
+# Zenodo release preparation
+
+Proposed version: v1.0.0 (software and associated reproducibility artifacts).
+
+- [x] Reproduce saved predictions and original post-hoc outputs; archive results.
+- [x] Validate the 11 manuscript/supplementary tables.
+- [x] Record five working-input fingerprints and author-confirmed CIC-DoS2017 acquisition URL.
+- [x] Prepare .zenodo.json metadata and proposed release notes.
+- [ ] Complete and review reachable-history privacy scan.
+- [ ] Confirm Kaggle dataset license and derived-artifact distribution rights; confirm other source obligations.
+- [ ] Authors approve metadata, archive scope and code license. The proposed version is not yet published. No license has been selected in .zenodo.json.
+- [ ] Change the existing repository to public (only with author approval).
+- [ ] At https://zenodo.org/account/settings/github/, click Sync now and enable this specific repository.
+- [ ] Create a published GitHub release tagged v1.0.0 on the reviewed main commit. Do not publish a release before enabling the integration.
+- [ ] Confirm the resulting Zenodo record, creators, version, license, archived files and version-specific DOI; use that DOI in the manuscript. No DOI is assigned yet.
+
+Official instructions:
+https://help.zenodo.org/docs/github/enable-repository/
+https://help.zenodo.org/docs/github/describe-software/zenodo-json/
+https://help.zenodo.org/docs/github/archive-software/github-upload/
+
+Zenodo uses .zenodo.json instead of CITATION.cff when both are present. The staged JSON omits the license deliberately pending approval; do not rely on a platform default to grant rights. The GitHub-linked account alone does not enable the specific repository. The integration cannot access private repositories.

@@ -1,0 +1,51 @@
+{
+  "title": "Reproducible Evaluation of DNN and SimpleRNN for DoS Detection: Multi-Seed Comparison and Prior-Shift Analysis of Oversampling",
+  "upload_type": "software",
+  "description": "<p>Reproducibility artifacts for a binary denial-of-service detection study comparing DNN and one-step SimpleRNN on NSL-KDD, UNSW-NB15, and CIC-DoS2017. The archive contains the V5 notebooks, 160 saved prediction runs across ten matched seeds, per-preset logs, analysis scripts, source fingerprints, and the regenerated tables and figures.</p><p>Saved-prediction verification passed for all 160 NPZ files; 558 checks across 11 manuscript and supplementary tables found no discrepancies. The post-hoc prior-adjustment analysis covers 80 runs. The archive does not contain the original traffic datasets and does not claim an independent full-training replay. CIC-DoS2017 was obtained from the Kaggle distribution by dhoogla, with the working parquet fingerprint recorded in the documentation.</p>",
+  "creators": [
+    {
+      "name": "Hidayatulloh, Maulana Rizqy",
+      "affiliation": "Syarif Hidayatullah State Islamic University Jakarta"
+    },
+    {
+      "name": "Pebrianto, Juri",
+      "affiliation": "Syarif Hidayatullah State Islamic University Jakarta"
+    }
+  ],
+  "version": "1.0.0",
+  "language": "eng",
+  "access_right": "open",
+  "keywords": [
+    "network intrusion detection",
+    "denial of service",
+    "reproducibility",
+    "deep neural network",
+    "SimpleRNN",
+    "class imbalance",
+    "SMOTE",
+    "prior probability adjustment",
+    "calibration"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.kaggle.com/datasets/dhoogla/cicdos2017",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.unb.ca/cic/datasets/nsl.html",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://research.unsw.edu.au/projects/unsw-nb15-dataset",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.unb.ca/cic/datasets/dos-dataset.html",
+      "relation": "references",
+      "resource_type": "dataset"
+    }
+  ]
+}
