@@ -1,0 +1,7 @@
+﻿dataset,strategi,n_results,n_selected_threshold,n_split_log,n_models,n_seeds_per_model,split_hash_aligned_all_three,cw_or_nosmote_no_synthetic,status
+UNSW-NB15,NoSMOTE,220,20,10,2,10,True,True,LENGKAP
+UNSW-NB15,SMOTE,220,20,10,2,10,True,True,LENGKAP
+UNSW-NB15,Class Weight,220,20,10,2,10,True,True,LENGKAP
+CICDoS2017,NoSMOTE,220,20,10,2,10,True,True,LENGKAP
+CICDoS2017,SMOTE,220,20,10,2,10,True,True,LENGKAP
+CICDoS2017,Class Weight,220,20,10,2,10,True,True,LENGKAP
