@@ -1,0 +1,2 @@
+dataset,n_pairs,dnn_mean,dnn_std,rnn_mean,rnn_std,mean_diff_dnn_minus_rnn,t_statistic,t_p_value,t_significant_0.05,wilcoxon_statistic,wilcoxon_p_value,wilcoxon_significant_0.05,wilcoxon_min_attainable_p_two_sided,cohens_dz,alpha
+CICDoS2017,10,0.9815997219133135,0.004077767236199894,0.9810590374624519,0.0026049005617944008,0.0005406844508615948,0.35301309114827706,0.7322055416028441,False,21.0,0.556640625,False,0.001953125,0.11163254118851804,0.05
