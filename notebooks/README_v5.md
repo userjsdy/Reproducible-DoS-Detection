@@ -16,7 +16,7 @@ Empat notebook v5 adalah **salinan revisi v4**, ditulis ke folder baru. Dataset 
 - `V5_PR_AUC_EQUIVALENCE_MARGIN=0.01` adalah margin eksploratif, **bukan preregistrasi dan bukan bukti bahwa model sama**.
 - Uji statistik 10 seed mengukur variasi seed/split, bukan generalisasi ke lingkungan dunia nyata.
 - Uji determinisme full replay otomatis untuk seed pertama model DNN pada baseline B_NOSMOTE. Membutuhkan pelatihan ulang sekali.
-- `results_v4` harus tetap tidak berubah; jalankan semua eksperimen ke `results V5`.
+- `results_v4` harus tetap tidak berubah; jalankan semua eksperimen ke `results_v5`.
 - Script diuji **kompilasi statis**, belum dieksekusi end-to-end karena dataset asli dan TensorFlow tidak ada di lingkungan lokal ini.
 
 
@@ -25,14 +25,13 @@ Empat notebook v5 adalah **salinan revisi v4**, ditulis ke folder baru. Dataset 
 Folder induk: `Skripsi_NIDS`
 
 - Folder notebook: `Skripsi_NIDS/kode V5/`
-- Folder output otomatis: `Skripsi_NIDS/results V5/`
+- Folder output baru: `Skripsi_NIDS/results_v5/`
 
-Semua notebook v5 memakai `RESULTS_DIR = ROOT + '/results V5'`.
-Pastikan Google Drive terpasang di Colab (`/content/drive/MyDrive/Skripsi_NIDS`) dan dataset tetap tersedia pada jalur v4.
+Keempat notebook memakai variabel `DRIVE_MOUNT`, `PROJECT_ROOT`, dan `RESULTS_DIR` (dapat diatur melalui `os.environ` sebelum sel konfigurasi dijalankan). Default: `/content/drive`, `MyDrive/Skripsi_NIDS` di bawah mount, dan `results_v5` di bawah ROOT. Folder sumber historis di Drive bernama `results V5`; untuk membaca salinan lama, atur `RESULTS_DIR` secara eksplisit, dan gunakan folder output terpisah untuk pelatihan baru. Pasang dependensi dari `requirements-train.txt` (versi tercatat, belum diuji sebagai lockfile).
 Jalankan notebook eksperimen 1–3 sampai selesai, kemudian jalankan notebook ringkasan 4.
 Gunakan `RUN_PRESET` untuk setiap preset yang diperlukan; folder output akan terisi otomatis tanpa mengubah `results_v4`.
 
-Jika `SMOKE_TEST=True`, file diagnostik disimpan pada `results V5_SMOKE`, bukan pada folder hasil penelitian utama.
+Jika `SMOKE_TEST=True`, file diagnostik disimpan pada `results_v5_SMOKE`, bukan pada folder hasil penelitian utama.
 
 ## Preset default saat pertama kali dijalankan
 
