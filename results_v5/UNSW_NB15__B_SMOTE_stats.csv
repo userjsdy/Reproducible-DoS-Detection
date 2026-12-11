@@ -1,0 +1,2 @@
+dataset,n_pairs,dnn_mean,dnn_std,rnn_mean,rnn_std,mean_diff_dnn_minus_rnn,t_statistic,t_p_value,t_significant_0.05,wilcoxon_statistic,wilcoxon_p_value,wilcoxon_significant_0.05,wilcoxon_min_attainable_p_two_sided,cohens_dz,alpha
+UNSW-NB15,10,0.9064630969166148,0.015828704893211164,0.892658099088399,0.008647296531410956,0.01380499782821577,2.822429351628273,0.019967653966453173,True,4.0,0.013671875,True,0.001953125,0.892530528605761,0.05
