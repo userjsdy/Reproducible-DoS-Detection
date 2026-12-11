@@ -13,9 +13,10 @@ Proposed version: v1.0.0 (software and associated reproducibility artifacts).
 - [x] Select MIT for original code and CC BY-NC-SA 4.0 for original data artifacts; record both in licensing documentation and Zenodo description.
 - [ ] Obtain supervisor review of final revised repository before tagging.
 - [x] Repository is public.
-- [x] Add all 64 requested original per-preset CSVs, rename the results folder, and parameterize the notebook paths on the supervisor revision branch.
+- [x] Add all 64 requested original per-preset CSVs, rename the results folder, and parameterize the notebook paths on main.
 - [x] Verify saved predictions, source hashes and frozen tables on revised code (run 48753342717).
-- [ ] Rename repository to Reproducible-DoS-Detection before DOI creation.
+- [x] Rename repository to Reproducible-DoS-Detection before DOI creation.
+- [x] Promote supervisor revisions to main; main workflow run 48754735588 completed successfully on commit f305b0a.
 - [ ] At https://zenodo.org/account/settings/github/, click Sync now and enable this specific repository.
 - [ ] Create a published GitHub release tagged v1.0.0 on the reviewed main commit. Do not publish a release before enabling the integration.
 - [ ] Confirm the resulting Zenodo record, creators, version, license, archived files and version-specific DOI; use that DOI in the manuscript. No DOI is assigned yet.

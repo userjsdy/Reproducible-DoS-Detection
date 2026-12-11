@@ -2,7 +2,7 @@
 
 Tested commit: bf0aa3a9fb78bf8e46e94edc8dfe8bc7dc5ba716
 
-Successful GitHub Actions run: https://github.com/userjsdy/Reproducible-DoS-Detection-/actions/runs/48144000614
+Successful GitHub Actions run: https://github.com/userjsdy/Reproducible-DoS-Detection/actions/runs/48144000614
 
 | Check | Result |
 | --- | ---: |

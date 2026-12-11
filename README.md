@@ -19,7 +19,7 @@ The [verified outputs](verified_outputs/) contain the permanent evidence from th
 - Four manuscript PNGs match the supplied Stage-2 figures byte-for-byte.
 - 558 manuscript and supplementary table checks across 11 tables, zero mismatches.
 
-See [successful workflow run 48139245128](https://github.com/userjsdy/Reproducible-DoS-Detection-/actions/runs/48139245128). Reproducing saved predictions requires no new training. Raw-data training reproduction remains a separate task. Validation selects operational thresholds; matched test FPR is descriptive, not a deployment threshold. Do not use partial legacy aggregate exports as the full 160-run dataset.
+See [successful workflow run 48139245128](https://github.com/userjsdy/Reproducible-DoS-Detection/actions/runs/48139245128). Reproducing saved predictions requires no new training. Raw-data training reproduction remains a separate task. Validation selects operational thresholds; matched test FPR is descriptive, not a deployment threshold. Do not use partial legacy aggregate exports as the full 160-run dataset.
 
 ## Official dataset sources
 
@@ -29,7 +29,7 @@ See [successful workflow run 48139245128](https://github.com/userjsdy/Reproducib
 
 Raw datasets are not redistributed. The CIC-DoS2017 working parquet was obtained from the [Kaggle distribution by dhoogla](https://www.kaggle.com/datasets/dhoogla/cicdos2017), whose data card lists [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Its size and SHA-256 are recorded in [dataset fingerprints](docs/dataset_input_fingerprints.csv). The exact Kaggle version is not recorded.
 
-The revised repository includes eight original CSV categories per dataset/preset (64 additional files). See [the prediction verification explanation](docs/PREDICTION_VERIFICATION.md) and [the latest successful revision workflow](https://github.com/userjsdy/Reproducible-DoS-Detection-/actions/runs/48753342717).
+The revised repository includes eight original CSV categories per dataset/preset (64 additional files). See [the prediction verification explanation](docs/PREDICTION_VERIFICATION.md) and [the successful main-branch workflow](https://github.com/userjsdy/Reproducible-DoS-Detection/actions/runs/48754735588).
 
 ## License
 

@@ -1,6 +1,6 @@
 # Verified V5 reproduction results
 
-Successful GitHub Actions run: https://github.com/userjsdy/Reproducible-DoS-Detection-/actions/runs/48138158973
+Successful GitHub Actions run: https://github.com/userjsdy/Reproducible-DoS-Detection/actions/runs/48138158973
 Tested commit: a9de92e454cd01dacacdf973943d1407a73eb479
 Permanent results commit: c6578032ae5a7f335611f4f7c2d33248e490d8e9
 
@@ -19,4 +19,6 @@ Successful workflow run 48139245128 tested commit e04fc6718d818ab0c352a543f3cfb6
 
 ## Supervisor revision verification
 
-[Workflow run 48753342717](https://github.com/userjsdy/Reproducible-DoS-Detection-/actions/runs/48753342717) succeeded on commit `0d9610d745080b4852a3a7c69182ccde8441993a`. The downloaded audit confirms 160/160 saved-prediction checks, 160/160 independent SHA-256 matches and 558/558 manuscript/supplementary table checks. The reference-mean comparison, post-hoc analysis and figure-generation steps also succeeded. All 207 original V5 files retain their Git blob SHA after directory rename, including 160 NPZs; the 64 original additional per-preset CSVs match the source byte sizes and aggregate Git blob fingerprint. No training was performed. The enhanced metric discrepancy is documented in PREDICTION_VERIFICATION.md. The historical verified_outputs remain unchanged.
+[Workflow run 48753342717](https://github.com/userjsdy/Reproducible-DoS-Detection/actions/runs/48753342717) succeeded on commit `0d9610d745080b4852a3a7c69182ccde8441993a`. The downloaded audit confirms 160/160 saved-prediction checks, 160/160 independent SHA-256 matches and 558/558 manuscript/supplementary table checks. The reference-mean comparison, post-hoc analysis and figure-generation steps also succeeded. All 207 original V5 files retain their Git blob SHA after directory rename, including 160 NPZs; the 64 original additional per-preset CSVs match the source byte sizes and aggregate Git blob fingerprint. No training was performed. The enhanced metric discrepancy is documented in PREDICTION_VERIFICATION.md. The historical verified_outputs remain unchanged.
+
+The revised main branch subsequently passed [workflow run 48754735588](https://github.com/userjsdy/Reproducible-DoS-Detection/actions/runs/48754735588) on commit `f305b0ab21c5170be2ac74c37c6dc3e9f636f8d0`. The repository was renamed to Reproducible-DoS-Detection without changing the experimental artifacts.
