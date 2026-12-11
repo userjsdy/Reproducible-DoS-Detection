@@ -1,0 +1,12 @@
+# Recorded original V5 training environment (Google Colab, CPU).
+# Source: per-preset environment CSVs. Recorded versions, not a tested install lock.
+# Recorded Python version: 3.13.18
+tensorflow==2.21.0
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+imbalanced-learn==0.14.2
+# Imported by notebooks; versions not recorded:
+scipy
+matplotlib
+seaborn

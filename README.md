@@ -2,7 +2,7 @@
 
 Research artifacts for Maulana Rizqy Hidayatulloh and Juri Pebrianto, Syarif Hidayatullah State Islamic University Jakarta.
 
-**Status: private staging repository, not a published archive.** Saved-prediction reproduction and table verification passed. Public release, dataset-source review, license and DOI remain pending.
+Companion artifacts for the manuscript *Reproducible Evaluation of DNN and SimpleRNN for DoS Detection: Multi-Seed Comparison and Prior-Shift Analysis of Oversampling*. Saved-prediction reproduction and table verification passed at the documented historical commits.
 
 ## Experimental design
 
@@ -10,7 +10,7 @@ Binary normal versus DoS-related traffic on NSL-KDD, UNSW-NB15 and CIC DoS (2017
 
 ## Reproduce the analysis
 
-See [reproduction guide](docs/REPRODUCTION.md), [verified results](docs/VERIFIED_RESULTS.md), [dataset fingerprints](docs/dataset_input_fingerprints.csv), and [dataset distribution review](docs/DATASET_DISTRIBUTION_REVIEW.md).
+See [reproduction guide](docs/REPRODUCTION.md), [verified results](docs/VERIFIED_RESULTS.md), [dataset fingerprints](docs/dataset_input_fingerprints.csv), and [dataset distribution review](docs/DATASET_DISTRIBUTION_REVIEW.md). Training dependencies are recorded in [requirements-train.txt](requirements-train.txt); analysis dependencies are in [posthoc/requirements.txt](posthoc/requirements.txt).
 
 The [verified outputs](verified_outputs/) contain the permanent evidence from the successful reproduction and archival workflow, including:
 
@@ -25,10 +25,15 @@ See [successful workflow run 48139245128](https://github.com/userjsdy/Reproducib
 
 - NSL-KDD: https://www.unb.ca/cic/datasets/nsl.html
 - UNSW-NB15: https://research.unsw.edu.au/projects/unsw-nb15-dataset
-- CIC DoS (2017): https://www.unb.ca/cic/datasets/dos-dataset.html (distinct from CIC-IDS2017).
+- CIC DoS (2017): https://www.unb.ca/cic/datasets/dos-dataset.html (distinct from CIC-IDS2017), introduced by Jazi et al. (2017).
 
-Raw datasets are not redistributed. The CIC-DoS2017 working parquet was obtained from the author-confirmed [Kaggle distribution by dhoogla](https://www.kaggle.com/datasets/dhoogla/cicdos2017). The data card displays [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), confirmed by the author's screenshot. Its fingerprint is recorded; the exact Kaggle version and rights for redistribution of derived artifacts remain to be reviewed.
+Raw datasets are not redistributed. The CIC-DoS2017 working parquet was obtained from the [Kaggle distribution by dhoogla](https://www.kaggle.com/datasets/dhoogla/cicdos2017), whose data card lists [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Its size and SHA-256 are recorded in [dataset fingerprints](docs/dataset_input_fingerprints.csv). The exact Kaggle version is not recorded.
 
-## Release and licensing
+## License
 
-Public release, distribution permissions, code license and Zenodo DOI are pending author review. See the [release checklist](docs/ZENODO_RELEASE_CHECKLIST.md) and [proposed release notes](RELEASE_NOTES.md). The proposed version is v1.0.0. Do not cite this private staging repository as a published archive.
+- Original code (scripts, notebooks and workflows): MIT ([LICENSE](LICENSE)).
+- Original data artifacts (NPZ, CSV and tables): CC BY-NC-SA 4.0 ([LICENSE-DATA](LICENSE-DATA)), subject to applicable third-party source terms. The data license does not change the MIT license of the code.
+
+## Release
+
+The version-specific Zenodo DOI will be added after supervisor review and publication of v1.0.0. See [release notes](RELEASE_NOTES.md) and [release checklist](docs/ZENODO_RELEASE_CHECKLIST.md).

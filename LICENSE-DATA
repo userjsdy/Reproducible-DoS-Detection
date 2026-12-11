@@ -1,0 +1,9 @@
+Data artifacts — Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+
+Copyright (c) 2026 Maulana Rizqy Hidayatulloh and Juri Pebrianto (original research artifacts only).
+
+The authors license their original data artifacts (saved prediction NPZ files, CSV logs, summaries and tables) under CC BY-NC-SA 4.0. The binding license text is https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en . The human-readable summary is https://creativecommons.org/licenses/by-nc-sa/4.0/ .
+
+Attribution: cite the authors, this repository and the original datasets; identify modifications, retain license notices, and link the license. Commercial use is not permitted under this license. Adapted licensed material must be shared under the applicable ShareAlike terms.
+
+Original code (scripts, notebooks and workflows) is licensed under MIT; see LICENSE. The raw datasets are not redistributed. Third-party rights are not granted by the authors beyond rights they hold; source-specific conditions continue to apply. See docs/DATASET_ATTRIBUTION.md and docs/DATASET_DISTRIBUTION_REVIEW.md. CIC-DoS2017 was obtained from the Kaggle redistribution by dhoogla, https://www.kaggle.com/datasets/dhoogla/cicdos2017, which lists CC BY-NC-SA 4.0.
