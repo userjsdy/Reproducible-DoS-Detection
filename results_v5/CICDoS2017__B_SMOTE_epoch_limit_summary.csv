@@ -1,0 +1,3 @@
+dataset,model,n_runs,n_stopped_by_max_epochs,mean_best_epoch,mean_epochs_run,max_epochs_run
+CICDoS2017,DNN,10,0,19.9,29.9,42
+CICDoS2017,RNN,10,0,16.1,26.1,37
