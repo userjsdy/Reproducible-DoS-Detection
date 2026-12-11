@@ -1,4 +1,4 @@
-# Release notes — v1.0.0 (proposed)
+# Release notes — v1.0.0
 
 Initial research-artifact release for the manuscript *Reproducible Evaluation of DNN and SimpleRNN for DoS Detection: Multi-Seed Comparison and Prior-Shift Analysis of Oversampling*.
 

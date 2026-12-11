@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Read-only release hygiene check. Reports counts and file paths, never matching secret values."""
 import io
 import re

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Validate repository NPZ hashes against two independent source references."""
 from pathlib import Path
 import csv

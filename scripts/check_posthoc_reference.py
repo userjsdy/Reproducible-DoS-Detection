@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Compare newly recomputed post-hoc summaries to selected means from the original Stage 1 archive."""
 from pathlib import Path
 import numpy as np

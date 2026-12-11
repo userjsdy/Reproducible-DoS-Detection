@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Consolidate the eight finalized V5 per-preset run logs (no training)."""
 import csv
 from pathlib import Path

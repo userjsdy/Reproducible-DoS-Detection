@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Join archived run and threshold logs for the 160 finalized V5 runs."""
 import csv
 from pathlib import Path

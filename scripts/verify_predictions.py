@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Read-only V5 NPZ verification. Run in a clone: python scripts/verify_predictions.py.
 Requires NumPy, pandas and scikit-learn; use posthoc/requirements.txt.
 Git blob SHA-1 matches the recorded repository snapshot, not independently the Drive source.

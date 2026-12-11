@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Audit the frozen manuscript tables against V5 logs and regenerated post-hoc data.
 No training and no changes to the published presentation values. Report discrepancies.
 """
