@@ -10,3 +10,5 @@ imbalanced-learn==0.14.2
 scipy
 matplotlib
 seaborn
+# Parquet reader needed for CIC-DoS2017 (version not recorded)
+pyarrow

@@ -65,9 +65,13 @@ def verify():
                       macro_f1=f1_score(y,pred,average="macro",zero_division=0),
                       pr_auc=average_precision_score(y,score),brier_score=brier_score_loss(y,score),
                       test_tpr_at_fpr_budget_descriptive=np.interp(.01,fpr,tpr))
-        error = max(abs(float(v)-float(q[k])) for k,v in values.items())
-        assert error <= 1e-6, (path,error)
-        results.append(dict(path=r["path"],sha256=sha256,max_abs_metric_difference=error,status="PASS"))
+        differences = {k: abs(float(v)-float(q[k])) for k,v in values.items()}
+        metric = max(differences, key=differences.get)
+        error = differences[metric]
+        assert error <= 1e-6, (path,metric,error)
+        results.append(dict(path=r["path"],sha256=sha256,max_abs_metric_difference=error,status="PASS",
+                            max_difference_metric=metric,archived_metric_value=float(q[metric]),
+                            recomputed_metric_value=float(values[metric]),tolerance=1e-6))
     assert len(splits) == 30
     return results
 
