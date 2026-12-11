@@ -9,7 +9,7 @@ SEEDS = [42,123,456,789,1011,1213,1415,1617,1819,2021]
 METRICS = ["recall_dos","fpr","pr_auc","macro_f1","precision_dos","brier_score","test_tpr_at_fpr_budget_descriptive","test_fpr_exact","test_recall_exact"]
 
 def main():
-    source = ROOT / "results V5"
+    source = ROOT / "results_v5"
     dest = ROOT / "consolidated"
     dest.mkdir(exist_ok=True)
     rows, groups, header = [], [], None

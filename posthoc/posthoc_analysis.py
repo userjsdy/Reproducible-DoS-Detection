@@ -1,5 +1,5 @@
 """Read-only post-hoc analysis of archived V5 NoSMOTE/SMOTE predictions.
-Usage: python posthoc_analysis.py --source '/path/to/results V5' --output './posthoc_output'
+Usage: python posthoc_analysis.py --source '/path/to/results_v5' --output './posthoc_output'
 No model training; no threshold fitting on test data. Matched test FPR is descriptive.
 """
 from pathlib import Path

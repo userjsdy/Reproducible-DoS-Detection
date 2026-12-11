@@ -11,7 +11,7 @@ import pandas as pd
 from scipy.stats import t, wilcoxon
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "results V5"
+SOURCE = ROOT / "results_v5"
 FROZEN = ROOT / "manuscript_assets/tables"
 OUT = ROOT / "audit_output"
 POST = ROOT / "posthoc_recomputed"

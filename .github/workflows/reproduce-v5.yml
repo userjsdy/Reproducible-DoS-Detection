@@ -2,13 +2,13 @@ name: V5 saved-prediction reproduction
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, supervisor-revisions-v1]
     paths:
       - '.github/workflows/reproduce-v5.yml'
       - 'scripts/**'
       - 'posthoc/**'
       - 'manuscript_assets/build_figures.py'
-      - 'results V5/**'
+      - 'results_v5/**'
       - 'reproducibility/npz_manifest.csv'
 permissions:
   contents: read
@@ -34,14 +34,14 @@ jobs:
       - name: Compare all independent source hashes
         run: python scripts/check_independent_hashes.py
       - name: Recompute original post-hoc analysis
-        run: python posthoc/posthoc_analysis.py --source "results V5" --output posthoc_recomputed
+        run: python posthoc/posthoc_analysis.py --source "results_v5" --output posthoc_recomputed
       - name: Compare original reference means
         run: python scripts/check_posthoc_reference.py
       - name: Validate all frozen manuscript and supplementary tables
         run: python scripts/validate_manuscript_tables.py
       - name: Rebuild manuscript figures
-        run: python manuscript_assets/build_figures.py --posthoc posthoc_recomputed --v5 "results V5" --output figures_recomputed
-      - name: Store verification outputs in this private repository's Actions artifacts
+        run: python manuscript_assets/build_figures.py --posthoc posthoc_recomputed --v5 "results_v5" --output figures_recomputed
+      - name: Store verification outputs in Actions artifacts
         uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -56,7 +56,7 @@ jobs:
 
   archive-verified:
     needs: reproduce
-    if: github.event_name == 'push' && contains(github.event.head_commit.message, '[archive verified outputs]')
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[archive verified outputs]')
     runs-on: ubuntu-24.04
     permissions:
       contents: write

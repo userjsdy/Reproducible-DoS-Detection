@@ -13,7 +13,7 @@ def main():
     runs = read(ROOT / "consolidated/v5_all_runs_thr05_160.csv")
     selected = []
     for d,p in PAIRS:
-        rows=read(ROOT / "results V5" / f"{d}__{p}_selected_threshold.csv")
+        rows=read(ROOT / "results_v5" / f"{d}__{p}_selected_threshold.csv")
         assert len(rows)==20 and all(r["preset"]==p for r in rows)
         selected.extend(rows)
     lookup={key(r):r for r in selected}

@@ -11,7 +11,7 @@ import pandas as pd
 from sklearn.metrics import average_precision_score, brier_score_loss, confusion_matrix, f1_score, roc_curve
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "results V5"
+SOURCE = ROOT / "results_v5"
 NAMES = {"NSL_KDD": "NSL-KDD", "UNSW_NB15": "UNSW-NB15", "CICDoS2017": "CICDoS2017"}
 
 def verify():
