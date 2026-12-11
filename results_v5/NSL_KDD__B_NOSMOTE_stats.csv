@@ -1,0 +1,2 @@
+dataset,n_pairs,dnn_mean,dnn_std,rnn_mean,rnn_std,mean_diff_dnn_minus_rnn,t_statistic,t_p_value,t_significant_0.05,wilcoxon_statistic,wilcoxon_p_value,wilcoxon_significant_0.05,wilcoxon_min_attainable_p_two_sided,cohens_dz,alpha
+NSL-KDD,10,0.9988809488910562,0.0002160037228512004,0.9988729869177864,0.0001626331283371179,7.961973269832168e-06,0.11638394068596501,0.9099038856845993,False,26.0,0.921875,False,0.001953125,0.036803833563358895,0.05
