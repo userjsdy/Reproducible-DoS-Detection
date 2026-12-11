@@ -29,6 +29,8 @@ See [successful workflow run 48139245128](https://github.com/userjsdy/Reproducib
 
 Raw datasets are not redistributed. The CIC-DoS2017 working parquet was obtained from the [Kaggle distribution by dhoogla](https://www.kaggle.com/datasets/dhoogla/cicdos2017), whose data card lists [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Its size and SHA-256 are recorded in [dataset fingerprints](docs/dataset_input_fingerprints.csv). The exact Kaggle version is not recorded.
 
+The revised repository includes eight original CSV categories per dataset/preset (64 additional files). See [the prediction verification explanation](docs/PREDICTION_VERIFICATION.md) and [the latest successful revision workflow](https://github.com/userjsdy/Reproducible-DoS-Detection-/actions/runs/48753342717).
+
 ## License
 
 - Original code (scripts, notebooks and workflows): MIT ([LICENSE](LICENSE)).

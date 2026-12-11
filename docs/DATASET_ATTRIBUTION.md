@@ -2,6 +2,7 @@
 
 ## CIC-DoS2017
 
+- Original study: H. H. Jazi, H. Gonzalez, N. Stakhanova, and A. A. Ghorbani, *Detecting HTTP-based application layer DoS attacks on web servers in the presence of sampling*, Computer Networks, 121, 25–36 (2017), https://doi.org/10.1016/j.comnet.2017.03.018.
 - Original dataset project: Canadian Institute for Cybersecurity, University of New Brunswick, https://www.unb.ca/cic/datasets/dos-dataset.html.
 - Distribution used: CIC-DoS2017, uploaded by dhoogla, Kaggle, https://www.kaggle.com/datasets/dhoogla/cicdos2017.
 - Displayed distribution license: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0), https://creativecommons.org/licenses/by-nc-sa/4.0/.
