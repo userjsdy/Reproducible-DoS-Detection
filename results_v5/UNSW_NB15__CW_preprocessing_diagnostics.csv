@@ -1,0 +1,11 @@
+dataset,seed,preset,scaler,oversampler,split_hash,synthetic_n,synthetic_pct,max_abs_train_raw,max_abs_train_scaled,max_abs_val_scaled,max_abs_test_scaled,n_iqr0_features,n_const_features,n_num_features,n_cat_cols,n_onehot,n_features_final,n_unknown_val_total,n_unknown_test_total,synthetic_cat_cells_checked,synthetic_cat_fractional,synthetic_cat_valid,ncat_train__proto,unk_val__proto,unk_test__proto,ncat_train__service,unk_val__service,unk_test__service,ncat_train__state,unk_val__state,unk_test__state
+UNSW-NB15,42,CW,minmax,none,ff4306a2ae47,0,0.0,5344000000.0,1.0,1.2950127124786377,1.0016322135925293,8,0,39,3,157,196,0,2,0,0,True,133,0,0,13,0,0,8,0,2
+UNSW-NB15,123,CW,minmax,none,d5a4864daa4f,0,0.0,5344000000.0,1.0,1.2950127124786377,1.5849624872207642,8,0,39,3,156,195,0,3,0,0,True,132,0,1,13,0,0,8,0,2
+UNSW-NB15,456,CW,minmax,none,55853949bb49,0,0.0,5344000000.0,1.0,1.0066688060760498,1.072190761566162,8,0,39,3,159,198,0,0,0,0,True,133,0,0,13,0,0,10,0,0
+UNSW-NB15,789,CW,minmax,none,00129c5b9f50,0,0.0,5268000256.0,1.0,1.0006399154663086,1.0,8,0,39,3,158,197,0,1,0,0,True,133,0,0,13,0,0,9,0,1
+UNSW-NB15,1011,CW,minmax,none,4961f55a2dcb,0,0.0,5344000000.0,1.0,1.0,1.0036954879760742,8,0,39,3,158,197,0,1,0,0,True,133,0,0,13,0,0,9,0,1
+UNSW-NB15,1213,CW,minmax,none,e6c53208776e,0,0.0,4368000000.0,1.0,1.0452172756195068,1.2950127124786377,8,0,39,3,158,197,0,1,0,0,True,133,0,0,13,0,0,9,0,1
+UNSW-NB15,1415,CW,minmax,none,0d67e943c95e,0,0.0,5344000000.0,1.0,1.0662626028060913,1.5849624872207642,8,0,39,3,158,197,0,1,0,0,True,133,0,0,13,0,0,9,0,1
+UNSW-NB15,1617,CW,minmax,none,3d31631ab3be,0,0.0,5344000000.0,1.0,1.0380057096481323,1.0380057096481323,8,0,39,3,157,196,1,1,0,0,True,132,1,0,13,0,0,9,0,1
+UNSW-NB15,1819,CW,minmax,none,7dd30c201989,0,0.0,5268000256.0,1.0,1.0036954879760742,1.072190761566162,8,0,39,3,157,196,1,1,0,0,True,133,0,0,13,0,0,8,1,1
+UNSW-NB15,2021,CW,minmax,none,e3dc52f49859,0,0.0,5344000000.0,1.0,1.5849624872207642,1.047951579093933,8,0,39,3,157,196,2,0,0,0,True,133,0,0,13,0,0,8,2,0
