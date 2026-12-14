@@ -38,4 +38,4 @@ The revised repository includes eight original CSV categories per dataset/preset
 
 ## Release
 
-The version-specific Zenodo DOI will be added after supervisor review and publication of v1.0.0. See [release notes](RELEASE_NOTES.md) and [release checklist](docs/ZENODO_RELEASE_CHECKLIST.md).
+Version **1.0.0** was published on 2026-12-14 and archived on Zenodo. Cite the version-specific DOI: [10.5281/zenodo.25185582](https://doi.org/10.5281/zenodo.25185582). See the [GitHub release](https://github.com/userjsdy/Reproducible-DoS-Detection/releases/tag/v1.0.0), [release notes](RELEASE_NOTES.md), [citation metadata](CITATION.cff), and [release checklist](docs/ZENODO_RELEASE_CHECKLIST.md).

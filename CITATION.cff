@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use these research artifacts, please cite the versioned archive once released."
+message: "If you use these research artifacts, please cite the versioned archive."
 title: "Reproducible Evaluation of DNN and SimpleRNN for DoS Detection: Multi-Seed Comparison and Prior-Shift Analysis of Oversampling"
 type: software
 authors:
@@ -9,3 +9,6 @@ authors:
     given-names: Juri
 repository-code: "https://github.com/userjsdy/Reproducible-DoS-Detection"
 license: MIT
+doi: "10.5281/zenodo.25185582"
+version: "1.0.0"
+date-released: 2026-12-14
